@@ -33,7 +33,7 @@ class os_data(enum.IntEnum):
     tahoe =         25
     golden_gate =   27
     max_os =        99
- [
+
 class os_conversion:
 
     def os_to_kernel(os: str) -> int:
