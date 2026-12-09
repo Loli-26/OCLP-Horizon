@@ -20,7 +20,7 @@
 1. Install **Python 3.11+** from [python.org](https://python.org) (do not use Xcode's bundled Python).
 2. Clone and install dependencies:
    ```bash
-   git clone https://github.comLoli-26/OCLP-Horizon.git
+   git clone https://github.com/Loli-26/OCLP-Horizon.git
    cd OCLP-Horizon
    python3 -m venv venv
    source venv/bin/activate
