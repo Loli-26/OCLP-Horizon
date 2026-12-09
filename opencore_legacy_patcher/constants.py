@@ -13,7 +13,7 @@ from .detections import device_probe
 class Constants:
     def __init__(self) -> None:
         # Patcher Versioning
-        self.patcher_version:                 str = "3.0.0"  # OpenCore-Legacy-Patcher
+        self.patcher_version:                 str = "0.1.0-alpha"  # OCLP-Horizon
         self.patcher_support_pkg_version:     str = "2.0.9"  # PatcherSupportPkg
         self.copyright_date:                  str = "Copyright © 2020-2026 Dortania and OpenCore Legacy Patcher contributors"
         self.patcher_name:                    str = "OpenCore Legacy Patcher"
@@ -28,7 +28,7 @@ class Constants:
 
         # OpenCore Versioning
         # https://github.com/acidanthera/OpenCorePkg
-        self.opencore_version: str = "1.0.6"
+        self.opencore_version: str = "1.0.9"
 
         # Kext Versioning
         ## Acidanthera
@@ -254,8 +254,8 @@ class Constants:
             os_data.os_data.sonoma,
             os_data.os_data.sequoia,
             os_data.os_data.tahoe,
-        ]
-
+            os_data.golden_gate,
+        ] 
     @property
     def special_build(self):
         """
