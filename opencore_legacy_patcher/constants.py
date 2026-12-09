@@ -254,7 +254,7 @@ class Constants:
             os_data.os_data.sonoma,
             os_data.os_data.sequoia,
             os_data.os_data.tahoe,
-            os_data.golden_gate,
+            os_data.os_data.golden_gate,
         ] 
     @property
     def special_build(self):
